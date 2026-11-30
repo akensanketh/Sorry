@@ -1,6 +1,4 @@
-// export default FinalScreen;
 import { useEffect, useState } from "react";
-import celebration from "../assets/images/celebration.png";
 
 const FinalScreen = ({ onReplay }) => {
   const [show, setShow] = useState(false);
@@ -17,20 +15,13 @@ const FinalScreen = ({ onReplay }) => {
           show ? "opacity-100 scale-100" : "opacity-0 scale-95"
         }`}
       >
-        {/* Celebration Image */}
-        <img
-          src={celebration}
-          alt="celebration"
-          className="w-full max-h-[300px] object-contain mb-10"
-        />
-
         {/* Final Message */}
         <h1 className="text-4xl font-semibold text-gray-700 mb-6">
-          Mujhe pata tha tum zyada der naraz nahi reh sakti 🥹💖
+          Thank you for giving me another chance, Anushi 🥹💖
         </h1>
 
         <p className="text-2xl text-rose-600 mb-10">
-          Ab bas smiles hi smiles 🎉❤️
+          I’ll keep my promise—only smiles from now on 🎉🤍
         </p>
 
         {/* Replay */}

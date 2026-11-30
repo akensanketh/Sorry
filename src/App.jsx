@@ -26,7 +26,6 @@ function App() {
 
       {!showQuestion && !showFinal && (
         <Frame
-          image={story[current].image}
           text={story[current].text}
           onNext={() => {
             if (current === story.length - 1) {

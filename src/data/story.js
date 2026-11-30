@@ -1,28 +1,17 @@
-import img1 from "../assets/images/img1.jpg";
-import img2 from "../assets/images/img2.jpg";
-import img3 from "../assets/images/img3.jpg";
-import img4 from "../assets/images/img4.jpg";
-import img5 from "../assets/images/img5.jpg";
-
 export const story = [
   {
-    image: img1,
-    text: "Hiiii Goluuuu, Just wanted to tell you somethingggg...",
+    text: "Hey Princess… I know a simple 'sorry' can’t fix everything right away, but I needed to tell you something from my heart.",
   },
   {
-    image: img2,
-    text: "Do you remember this picture? Our first picture that you took ✨",
+    text: "I was wrong. I overthought things I shouldn’t have and said things I never meant, and it hurt you. Knowing I made you cry kept me up all night.",
   },
   {
-    image: img3,
-    text: "Our first trip as a hackathon... 🥺",
+    text: "I know you’re scared of getting hurt and feel like pulling away to protect your heart, even when we mean so much to each other.",
   },
   {
-    image: img4,
-    text: "A day full of enjoyymenttt 😌",
+    text: "When you asked if I was sure I wouldn’t do it again, I meant my promise with everything I have. I will never hurt you like that again.",
   },
   {
-    image: img5,
-    text: "Yeah, sometimes I do things that make you angry, and I am sorry for that. But just like this image, I choose US. So maaf kar de goluu ❤️",
+    text: "Please don’t change or drift away from me. No matter what, I choose us and our bond—just like the moment you gave me my nickname back. Please forgive me, Princess 🤍",
   },
 ];
