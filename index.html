@@ -4,9 +4,64 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>For You 🤍</title>
+    <link rel="stylesheet" href="./style.css" />
   </head>
   <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
+    <div class="app-shell">
+      <!-- Floating background emojis -->
+      <div id="floating-elements" class="floating-container" aria-hidden="true"></div>
+
+      <!-- Navbar -->
+      <nav class="navbar">
+        <h1 class="navbar-title">For My Princess 🤍</h1>
+        <p class="navbar-subtitle">Always yours, Aken 💕</p>
+      </nav>
+
+      <!-- Story Screen -->
+      <main id="story-screen" class="screen">
+        <div class="blob blob-top-left" aria-hidden="true"></div>
+        <div class="blob blob-bottom-right" aria-hidden="true"></div>
+
+        <div class="card story-card">
+          <p id="story-text" class="story-text"></p>
+          <button id="next-btn" class="btn btn-pink" type="button">Next 💖</button>
+        </div>
+      </main>
+
+      <!-- Question Screen -->
+      <main id="question-screen" class="screen hidden">
+        <div class="card question-card">
+          <h2 class="question-title">
+            Will you forgive me and not change how we are? 🥺
+          </h2>
+
+          <div id="button-area" class="button-area">
+            <button id="yes-btn" class="btn btn-green" type="button">Yes ❤️</button>
+            <button id="no-btn" class="btn btn-pink" type="button">No 😤</button>
+          </div>
+
+          <p id="no-limit-msg" class="no-limit-msg hidden">
+            Okay… I’ll keep trying until your heart feels safe again. Now there’s only one answer left 😌🤍
+          </p>
+        </div>
+      </main>
+
+      <!-- Final Screen -->
+      <main id="final-screen" class="screen hidden">
+        <div id="final-card" class="card final-card">
+          <h1 class="final-title">
+            Thank you for giving me another chance, Anushi 🥹💖
+          </h1>
+          <p class="final-subtitle">
+            I’ll keep my promise—only smiles from now on 🎉🤍
+          </p>
+          <button id="replay-btn" class="btn btn-purple" type="button">
+            Replay 🔁
+          </button>
+        </div>
+      </main>
+    </div>
+
+    <script src="./script.js"></script>
   </body>
 </html>
